@@ -1,16 +1,37 @@
-<h1 align="">Hi 👋, I'm Abdullah</h1>
-<h3 align="">I am a autonomous learner passionate about web and mobile app development (WIP 😁). I am a Python developer mainly interested and focused on Django, Flask, ReactJs and AWS.</h3>
-<h3 align="">Currently learning React Native, Flutter and Laravel</h3>
+<a href="https://aawan2805.github.io">
+  <img src="assets/banner.svg" alt="Abdullah, backend developer. Learning RAG, embeddings and LLMs. Building myDoc." width="100%">
+</a>
 
-- 🔭 I’m currently working on [descentralized marketplace](https://github.com/aawan2805/marketplace_dapp)
+<h3 align="center">
+  <a href="https://aawan2805.github.io">Visit my website</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/abdullah-bashir-yasmin-719a1b111">LinkedIn</a>
+</h3>
 
-- 🌱 I’m currently learning **AWS, React native and Flutter**
+Hi, I'm Abdullah 👋 I'm a backend developer with four years of experience building and maintaining APIs in Python and Django. I'm interested in AI, and I'm learning how embeddings, semantic search and local language models work by building with them.
 
-- 👨‍💻 All of my projects are available at https://github.com/aawan2805/
+### 🚧 Working on now
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+**[myDoc](https://github.com/aawan2805/myDoc)** answers questions about your own documents and shows the passages each answer came from. The models run locally, so nothing leaves your machine. It uses FastAPI, PostgreSQL with pgvector, Celery and Ollama.
+
+### ✅ Finished projects
+
+- **[EasyOrder](https://github.com/aawan2805/easyorder)**: restaurant ordering by QR code, with live order updates. Django, Channels and React.
+- **[Decentralized marketplace](https://github.com/aawan2805/marketplace_dapp)**: buying and selling with the payment held in a smart contract. Solidity and React.
+- **[Lines of Action player](https://github.com/aawan2805/LOAL)**: a board game bot with alpha-beta search. Java, written with a classmate.
+
+You can play against my Connect Four bot on [my website](https://aawan2805.github.io).
+
+### 🛠️ Tools I use
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">&nbsp;
+  <img src="assets/django.svg" alt="Django" title="Django" width="40" height="40">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="40" height="40">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="40" height="40">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="40" height="40">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40">&nbsp;
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> </p>
