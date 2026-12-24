@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/abdullah-bashir-yasmin-719a1b111">LinkedIn</a>
 </h3>
 
-Hi, I'm Abdullah 👋 I'm a backend developer with four years of experience building and maintaining APIs in Python and Django. I'm interested in AI, and I'm learning how embeddings, semantic search and local language models work by building with them.
+Hi, I'm Abdullah 👋 I'm a backend developer working with Python and Django, and I've been programming since 2017. AI is now my everyday programming partner: I use it for about 90% of my work. I'm also interested in how it works, and I'm learning how embeddings, semantic search and local language models work by building with them.
 
 ### 🚧 Working on now
 
