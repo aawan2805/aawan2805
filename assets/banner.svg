@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 428" role="img" aria-labelledby="t">
-<title id="t">Code editor showing a Python class: Abdullah, backend developer. Stack: Python, Django, FastAPI. Learning: RAG, embeddings, LLMs. Building: myDoc, work in progress. Website: aawan2805.github.io</title>
+<title id="t">Code editor showing a Python class: Abdullah, backend developer. Stack: Python, Django, FastAPI. Learning: RAG, embeddings, LLMs. Programming since 2017. AI is the pair programmer. Building: myDoc, work in progress. Website: aawan2805.github.io</title>
 <style>
 text{font:20px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;white-space:pre}
 .s{font-size:15px}
@@ -19,7 +19,7 @@ text{font:20px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",mon
 <text class="s" x="40" y="98" fill="#5d6aa0" text-anchor="end">1</text>
 <text class="l" style="animation-delay:0.00s" x="62" y="98" xml:space="preserve"><tspan fill="#8fb0ff">class </tspan><tspan fill="#7fe0d0">Abdullah</tspan><tspan fill="#eef1ff">(BackendDeveloper):</tspan></text>
 <text class="s" x="40" y="130" fill="#5d6aa0" text-anchor="end">2</text>
-<text class="l" style="animation-delay:0.18s" x="62" y="130" xml:space="preserve"><tspan fill="#8c98c8">    """Four years of APIs with Django."""</tspan></text>
+<text class="l" style="animation-delay:0.18s" x="62" y="130" xml:space="preserve"><tspan fill="#8c98c8">    """Programming since 2017."""</tspan></text>
 <text class="s" x="40" y="162" fill="#5d6aa0" text-anchor="end">3</text>
 <text class="s" x="40" y="194" fill="#5d6aa0" text-anchor="end">4</text>
 <text class="l" style="animation-delay:0.54s" x="62" y="194" xml:space="preserve"><tspan fill="#eef1ff">    stack = [</tspan><tspan fill="#ffcf24">"Python"</tspan><tspan fill="#eef1ff">, </tspan><tspan fill="#ffcf24">"Django"</tspan><tspan fill="#eef1ff">, </tspan><tspan fill="#ffcf24">"FastAPI"</tspan><tspan fill="#eef1ff">]</tspan></text>
@@ -28,6 +28,7 @@ text{font:20px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",mon
 <text class="s" x="40" y="258" fill="#5d6aa0" text-anchor="end">6</text>
 <text class="l" style="animation-delay:0.90s" x="62" y="258" xml:space="preserve"><tspan fill="#eef1ff">    building = </tspan><tspan fill="#ffcf24">"myDoc"</tspan><tspan fill="#ff8f8f">  # work in progress</tspan></text>
 <text class="s" x="40" y="290" fill="#5d6aa0" text-anchor="end">7</text>
+<text class="l" style="animation-delay:1.08s" x="62" y="290" xml:space="preserve"><tspan fill="#eef1ff">    pair_programmer = </tspan><tspan fill="#ffcf24">"AI"</tspan></text>
 <text class="s" x="40" y="322" fill="#5d6aa0" text-anchor="end">8</text>
 <text class="l" style="animation-delay:1.26s" x="62" y="322" xml:space="preserve"><tspan fill="#8fb0ff">    def </tspan><tspan fill="#7fe0d0">website</tspan><tspan fill="#eef1ff">(self):</tspan></text>
 <text class="s" x="40" y="354" fill="#5d6aa0" text-anchor="end">9</text>
